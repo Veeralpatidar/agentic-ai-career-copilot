@@ -1,0 +1,6 @@
+{
+  "dataset": "handwritten fictional jobs, 5 queries",
+  "top1_accuracy": 1.0,
+  "mrr": 1.0,
+  "elapsed_ms": 0.18006100000889091
+}

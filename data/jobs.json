@@ -1,0 +1,32 @@
+[
+  {
+    "id": 1,
+    "title": "AI Engineer",
+    "skills": "python pytorch llm rag"
+  },
+  {
+    "id": 2,
+    "title": "Backend Engineer",
+    "skills": "python sql fastapi docker"
+  },
+  {
+    "id": 3,
+    "title": "Data Scientist",
+    "skills": "python statistics pandas"
+  },
+  {
+    "id": 4,
+    "title": "ML Engineer",
+    "skills": "python pytorch docker"
+  },
+  {
+    "id": 5,
+    "title": "Frontend Engineer",
+    "skills": "javascript react css"
+  },
+  {
+    "id": 6,
+    "title": "Data Analyst",
+    "skills": "sql excel statistics"
+  }
+]
